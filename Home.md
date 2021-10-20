@@ -15,3 +15,10 @@ extract:
 map:
 ```
 
+## Writing directives
+There are a number of things to remember when writing directives:
+
+1. Indentation matters (a lot!)
+2. Do not use tabs, always use spaces
+3. Keep indentation consistent
+
